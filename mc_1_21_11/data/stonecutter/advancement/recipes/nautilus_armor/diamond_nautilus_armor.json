@@ -1,0 +1,36 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_diamond": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:diamond"
+          }
+        ]
+      }
+    },
+    "has_diamond_nautilus_armor": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:diamond_nautilus_armor"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_diamond",
+      "has_diamond_nautilus_armor"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "stonecutter:nautilus_armor/diamond_nautilus_armor"
+    ]
+  }
+}

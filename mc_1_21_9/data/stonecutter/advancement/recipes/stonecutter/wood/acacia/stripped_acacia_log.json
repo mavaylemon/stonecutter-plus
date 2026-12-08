@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "bamboo": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:stripped_acacia_log"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "stonecutter:stonecutter/wood/acacia/stripped_acacia_log/acacia_button",
+      "stonecutter:stonecutter/wood/acacia/stripped_acacia_log/acacia_door",
+      "stonecutter:stonecutter/wood/acacia/stripped_acacia_log/acacia_fence_gate",
+      "stonecutter:stonecutter/wood/acacia/stripped_acacia_log/acacia_fence",
+      "stonecutter:stonecutter/wood/acacia/stripped_acacia_log/acacia_planks",
+      "stonecutter:stonecutter/wood/acacia/stripped_acacia_log/acacia_pressure_plate",
+      "stonecutter:stonecutter/wood/acacia/stripped_acacia_log/acacia_sign",
+      "stonecutter:stonecutter/wood/acacia/stripped_acacia_log/acacia_slab",
+      "stonecutter:stonecutter/wood/acacia/stripped_acacia_log/acacia_stairs",
+      "stonecutter:stonecutter/wood/acacia/stripped_acacia_log/acacia_trapdoor",
+      "stonecutter:stonecutter/wood/acacia/stripped_acacia_log/crafting_table",
+      "stonecutter:stonecutter/wood/acacia/stripped_acacia_log/stick",
+      "stonecutter:stonecutter/wood/acacia/stripped_acacia_log/acacia_shelf"
+    ]
+  }
+}

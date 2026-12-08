@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "bamboo": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:mangrove_wood"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "stonecutter:stonecutter/wood/mangrove/mangrove_wood/mangrove_button",
+      "stonecutter:stonecutter/wood/mangrove/mangrove_wood/mangrove_door",
+      "stonecutter:stonecutter/wood/mangrove/mangrove_wood/mangrove_fence_gate",
+      "stonecutter:stonecutter/wood/mangrove/mangrove_wood/mangrove_fence",
+      "stonecutter:stonecutter/wood/mangrove/mangrove_wood/mangrove_planks",
+      "stonecutter:stonecutter/wood/mangrove/mangrove_wood/mangrove_pressure_plate",
+      "stonecutter:stonecutter/wood/mangrove/mangrove_wood/mangrove_sign",
+      "stonecutter:stonecutter/wood/mangrove/mangrove_wood/mangrove_slab",
+      "stonecutter:stonecutter/wood/mangrove/mangrove_wood/mangrove_stairs",
+      "stonecutter:stonecutter/wood/mangrove/mangrove_wood/mangrove_trapdoor",
+      "stonecutter:stonecutter/wood/mangrove/mangrove_wood/crafting_table",
+      "stonecutter:stonecutter/wood/mangrove/mangrove_wood/stick"
+    ]
+  }
+}

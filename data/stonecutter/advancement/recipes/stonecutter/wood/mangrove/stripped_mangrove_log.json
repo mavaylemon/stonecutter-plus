@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "bamboo": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:stripped_mangrove_log"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "stonecutter:stonecutter/wood/mangrove/stripped_mangrove_log/mangrove_button",
+      "stonecutter:stonecutter/wood/mangrove/stripped_mangrove_log/mangrove_door",
+      "stonecutter:stonecutter/wood/mangrove/stripped_mangrove_log/mangrove_fence_gate",
+      "stonecutter:stonecutter/wood/mangrove/stripped_mangrove_log/mangrove_fence",
+      "stonecutter:stonecutter/wood/mangrove/stripped_mangrove_log/mangrove_planks",
+      "stonecutter:stonecutter/wood/mangrove/stripped_mangrove_log/mangrove_pressure_plate",
+      "stonecutter:stonecutter/wood/mangrove/stripped_mangrove_log/mangrove_sign",
+      "stonecutter:stonecutter/wood/mangrove/stripped_mangrove_log/mangrove_slab",
+      "stonecutter:stonecutter/wood/mangrove/stripped_mangrove_log/mangrove_stairs",
+      "stonecutter:stonecutter/wood/mangrove/stripped_mangrove_log/mangrove_trapdoor",
+      "stonecutter:stonecutter/wood/mangrove/stripped_mangrove_log/crafting_table",
+      "stonecutter:stonecutter/wood/mangrove/stripped_mangrove_log/stick"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "bamboo": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:warped_hyphae"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "stonecutter:stonecutter/wood/warped/warped_hyphae/warped_button",
+      "stonecutter:stonecutter/wood/warped/warped_hyphae/warped_door",
+      "stonecutter:stonecutter/wood/warped/warped_hyphae/warped_fence_gate",
+      "stonecutter:stonecutter/wood/warped/warped_hyphae/warped_fence",
+      "stonecutter:stonecutter/wood/warped/warped_hyphae/warped_planks",
+      "stonecutter:stonecutter/wood/warped/warped_hyphae/warped_pressure_plate",
+      "stonecutter:stonecutter/wood/warped/warped_hyphae/warped_sign",
+      "stonecutter:stonecutter/wood/warped/warped_hyphae/warped_slab",
+      "stonecutter:stonecutter/wood/warped/warped_hyphae/warped_stairs",
+      "stonecutter:stonecutter/wood/warped/warped_hyphae/warped_trapdoor",
+      "stonecutter:stonecutter/wood/warped/warped_hyphae/crafting_table",
+      "stonecutter:stonecutter/wood/warped/warped_hyphae/stick"
+    ]
+  }
+}

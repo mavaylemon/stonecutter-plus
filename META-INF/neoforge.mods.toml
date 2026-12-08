@@ -1,0 +1,18 @@
+license="MIT"
+modLoader="lowcodefml"
+loaderVersion="[1,)"
+
+[[mods]]
+modId="stonecutter_plus"
+version="1.4"
+displayName="Stonecutter Plus"
+description="New crafts on stonecutter and more!"
+logoFile="pack.png"
+updateJSONURL="https://api.modrinth.com/updates/8xlDL32w/forge_updates.json?neoforge=only"
+authors="mavaylemon"
+displayURL="https://modrinth.com/datapack/stonecutter_plus"
+
+[[dependencies."stonecutter_plus"]]
+modId="minecraft"
+versionRange="[1.21,26.5)"
+side="CLIENT"

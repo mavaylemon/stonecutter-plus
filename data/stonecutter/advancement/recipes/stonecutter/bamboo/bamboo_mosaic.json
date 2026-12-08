@@ -1,0 +1,21 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "bamboo": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:bamboo_mosaic"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "stonecutter:stonecutter/bamboo/bamboo_mosaic/bamboo_mosaic_slab",
+      "stonecutter:stonecutter/bamboo/bamboo_mosaic/bamboo_mosaic_stairs"
+    ]
+  }
+}

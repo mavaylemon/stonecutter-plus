@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "D D",
+    "DDD",
+    "D D"
+  ],
+  "key": {
+    "D": "minecraft:diamond"
+  },
+  "result": {
+    "id": "minecraft:diamond_horse_armor"
+  }
+}

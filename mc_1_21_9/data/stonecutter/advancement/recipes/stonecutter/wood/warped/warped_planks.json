@@ -1,0 +1,23 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "bamboo": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:warped_planks"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "stonecutter:stonecutter/wood/warped/warped_planks/warped_button",
+      "stonecutter:stonecutter/wood/warped/warped_planks/warped_slab",
+      "stonecutter:stonecutter/wood/warped/warped_planks/warped_stairs",
+      "stonecutter:stonecutter/wood/warped/warped_planks/stick"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "bamboo": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:stripped_warped_stem"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "stonecutter:stonecutter/wood/warped/stripped_warped_stem/warped_button",
+      "stonecutter:stonecutter/wood/warped/stripped_warped_stem/warped_door",
+      "stonecutter:stonecutter/wood/warped/stripped_warped_stem/warped_fence_gate",
+      "stonecutter:stonecutter/wood/warped/stripped_warped_stem/warped_fence",
+      "stonecutter:stonecutter/wood/warped/stripped_warped_stem/warped_planks",
+      "stonecutter:stonecutter/wood/warped/stripped_warped_stem/warped_pressure_plate",
+      "stonecutter:stonecutter/wood/warped/stripped_warped_stem/warped_sign",
+      "stonecutter:stonecutter/wood/warped/stripped_warped_stem/warped_slab",
+      "stonecutter:stonecutter/wood/warped/stripped_warped_stem/warped_stairs",
+      "stonecutter:stonecutter/wood/warped/stripped_warped_stem/warped_trapdoor",
+      "stonecutter:stonecutter/wood/warped/stripped_warped_stem/crafting_table",
+      "stonecutter:stonecutter/wood/warped/stripped_warped_stem/stick",
+      "stonecutter:stonecutter/wood/warped/stripped_warped_stem/warped_shelf"
+    ]
+  }
+}

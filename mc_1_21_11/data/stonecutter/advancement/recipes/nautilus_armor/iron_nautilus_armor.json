@@ -1,0 +1,36 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_iron": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:iron_ingot"
+          }
+        ]
+      }
+    },
+    "has_iron_nautilus_armor": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:iron_nautilus_armor"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_iron",
+      "has_iron_nautilus_armor"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "stonecutter:nautilus_armor/iron_nautilus_armor"
+    ]
+  }
+}

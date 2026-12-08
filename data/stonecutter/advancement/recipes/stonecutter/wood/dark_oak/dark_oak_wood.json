@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "bamboo": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:dark_oak_wood"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "stonecutter:stonecutter/wood/dark_oak/dark_oak_wood/dark_oak_button",
+      "stonecutter:stonecutter/wood/dark_oak/dark_oak_wood/dark_oak_door",
+      "stonecutter:stonecutter/wood/dark_oak/dark_oak_wood/dark_oak_fence_gate",
+      "stonecutter:stonecutter/wood/dark_oak/dark_oak_wood/dark_oak_fence",
+      "stonecutter:stonecutter/wood/dark_oak/dark_oak_wood/dark_oak_planks",
+      "stonecutter:stonecutter/wood/dark_oak/dark_oak_wood/dark_oak_pressure_plate",
+      "stonecutter:stonecutter/wood/dark_oak/dark_oak_wood/dark_oak_sign",
+      "stonecutter:stonecutter/wood/dark_oak/dark_oak_wood/dark_oak_slab",
+      "stonecutter:stonecutter/wood/dark_oak/dark_oak_wood/dark_oak_stairs",
+      "stonecutter:stonecutter/wood/dark_oak/dark_oak_wood/dark_oak_trapdoor",
+      "stonecutter:stonecutter/wood/dark_oak/dark_oak_wood/crafting_table",
+      "stonecutter:stonecutter/wood/dark_oak/dark_oak_wood/stick"
+    ]
+  }
+}

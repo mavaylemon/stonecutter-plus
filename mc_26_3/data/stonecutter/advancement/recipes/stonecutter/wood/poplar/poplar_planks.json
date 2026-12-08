@@ -1,0 +1,23 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "bamboo": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:poplar_planks"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "stonecutter:stonecutter/wood/poplar/poplar_planks/poplar_button",
+      "stonecutter:stonecutter/wood/poplar/poplar_planks/poplar_slab",
+      "stonecutter:stonecutter/wood/poplar/poplar_planks/poplar_stairs",
+      "stonecutter:stonecutter/wood/poplar/poplar_planks/stick"
+    ]
+  }
+}

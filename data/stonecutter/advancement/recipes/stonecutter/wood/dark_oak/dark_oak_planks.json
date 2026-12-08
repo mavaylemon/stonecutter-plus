@@ -1,0 +1,23 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "bamboo": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:dark_oak_planks"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "stonecutter:stonecutter/wood/dark_oak/dark_oak_planks/dark_oak_button",
+      "stonecutter:stonecutter/wood/dark_oak/dark_oak_planks/dark_oak_slab",
+      "stonecutter:stonecutter/wood/dark_oak/dark_oak_planks/dark_oak_stairs",
+      "stonecutter:stonecutter/wood/dark_oak/dark_oak_planks/stick"
+    ]
+  }
+}

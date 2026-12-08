@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "bamboo": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:stripped_pale_oak_wood"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "stonecutter:stonecutter/wood/pale_oak/stripped_pale_oak_wood/pale_oak_button",
+      "stonecutter:stonecutter/wood/pale_oak/stripped_pale_oak_wood/pale_oak_door",
+      "stonecutter:stonecutter/wood/pale_oak/stripped_pale_oak_wood/pale_oak_fence_gate",
+      "stonecutter:stonecutter/wood/pale_oak/stripped_pale_oak_wood/pale_oak_fence",
+      "stonecutter:stonecutter/wood/pale_oak/stripped_pale_oak_wood/pale_oak_planks",
+      "stonecutter:stonecutter/wood/pale_oak/stripped_pale_oak_wood/pale_oak_pressure_plate",
+      "stonecutter:stonecutter/wood/pale_oak/stripped_pale_oak_wood/pale_oak_sign",
+      "stonecutter:stonecutter/wood/pale_oak/stripped_pale_oak_wood/pale_oak_slab",
+      "stonecutter:stonecutter/wood/pale_oak/stripped_pale_oak_wood/pale_oak_stairs",
+      "stonecutter:stonecutter/wood/pale_oak/stripped_pale_oak_wood/pale_oak_trapdoor",
+      "stonecutter:stonecutter/wood/pale_oak/stripped_pale_oak_wood/crafting_table",
+      "stonecutter:stonecutter/wood/pale_oak/stripped_pale_oak_wood/stick"
+    ]
+  }
+}

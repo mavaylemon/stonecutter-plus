@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "bamboo": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:stripped_cherry_log"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "stonecutter:stonecutter/wood/cherry/stripped_cherry_log/cherry_button",
+      "stonecutter:stonecutter/wood/cherry/stripped_cherry_log/cherry_door",
+      "stonecutter:stonecutter/wood/cherry/stripped_cherry_log/cherry_fence_gate",
+      "stonecutter:stonecutter/wood/cherry/stripped_cherry_log/cherry_fence",
+      "stonecutter:stonecutter/wood/cherry/stripped_cherry_log/cherry_planks",
+      "stonecutter:stonecutter/wood/cherry/stripped_cherry_log/cherry_pressure_plate",
+      "stonecutter:stonecutter/wood/cherry/stripped_cherry_log/cherry_sign",
+      "stonecutter:stonecutter/wood/cherry/stripped_cherry_log/cherry_slab",
+      "stonecutter:stonecutter/wood/cherry/stripped_cherry_log/cherry_stairs",
+      "stonecutter:stonecutter/wood/cherry/stripped_cherry_log/cherry_trapdoor",
+      "stonecutter:stonecutter/wood/cherry/stripped_cherry_log/crafting_table",
+      "stonecutter:stonecutter/wood/cherry/stripped_cherry_log/stick",
+      "stonecutter:stonecutter/wood/cherry/stripped_cherry_log/cherry_shelf"
+    ]
+  }
+}

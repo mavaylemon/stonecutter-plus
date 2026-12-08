@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "bamboo": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:stripped_bamboo_block"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "stonecutter:stonecutter/bamboo/stripped_bamboo_block/bamboo_button",
+      "stonecutter:stonecutter/bamboo/stripped_bamboo_block/bamboo_door",
+      "stonecutter:stonecutter/bamboo/stripped_bamboo_block/bamboo_fence",
+      "stonecutter:stonecutter/bamboo/stripped_bamboo_block/bamboo_mosaic_slab",
+      "stonecutter:stonecutter/bamboo/stripped_bamboo_block/bamboo_mosaic_stairs",
+      "stonecutter:stonecutter/bamboo/stripped_bamboo_block/bamboo_mosaic",
+      "stonecutter:stonecutter/bamboo/stripped_bamboo_block/bamboo_planks",
+      "stonecutter:stonecutter/bamboo/stripped_bamboo_block/bamboo_pressure_plate",
+      "stonecutter:stonecutter/bamboo/stripped_bamboo_block/bamboo_sign",
+      "stonecutter:stonecutter/bamboo/stripped_bamboo_block/bamboo_slab",
+      "stonecutter:stonecutter/bamboo/stripped_bamboo_block/bamboo_stairs",
+      "stonecutter:stonecutter/bamboo/stripped_bamboo_block/bamboo_trapdoor",
+      "stonecutter:stonecutter/bamboo/stripped_bamboo_block/stick"
+    ]
+  }
+}

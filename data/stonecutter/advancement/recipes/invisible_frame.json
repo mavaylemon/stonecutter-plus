@@ -1,0 +1,37 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "item_frame": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:item_frame"
+          }
+        ]
+      }
+    },
+    "glow_item_frame": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:glow_item_frame"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "glow_item_frame",
+      "item_frame"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "stonecutter:invisible_frame/invisible_glow_item_frame",
+      "stonecutter:invisible_frame/invisible_item_frame"
+    ]
+  }
+}

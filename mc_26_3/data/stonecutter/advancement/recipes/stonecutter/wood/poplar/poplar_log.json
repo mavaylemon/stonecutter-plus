@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "bamboo": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:poplar_log"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "stonecutter:stonecutter/wood/poplar/poplar_log/poplar_button",
+      "stonecutter:stonecutter/wood/poplar/poplar_log/poplar_door",
+      "stonecutter:stonecutter/wood/poplar/poplar_log/poplar_fence_gate",
+      "stonecutter:stonecutter/wood/poplar/poplar_log/poplar_fence",
+      "stonecutter:stonecutter/wood/poplar/poplar_log/poplar_planks",
+      "stonecutter:stonecutter/wood/poplar/poplar_log/poplar_pressure_plate",
+      "stonecutter:stonecutter/wood/poplar/poplar_log/poplar_sign",
+      "stonecutter:stonecutter/wood/poplar/poplar_log/poplar_slab",
+      "stonecutter:stonecutter/wood/poplar/poplar_log/poplar_stairs",
+      "stonecutter:stonecutter/wood/poplar/poplar_log/poplar_trapdoor",
+      "stonecutter:stonecutter/wood/poplar/poplar_log/crafting_table",
+      "stonecutter:stonecutter/wood/poplar/poplar_log/stick"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "packed_mud": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "packed_mud"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "stonecutter:stonecutter/packed_mud/mud_brick_slab",
+      "stonecutter:stonecutter/packed_mud/mud_brick_stairs",
+      "stonecutter:stonecutter/packed_mud/mud_brick_wall",
+      "stonecutter:stonecutter/packed_mud/mud_bricks"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "bamboo": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:poplar_wood"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "stonecutter:stonecutter/wood/poplar/poplar_wood/poplar_button",
+      "stonecutter:stonecutter/wood/poplar/poplar_wood/poplar_door",
+      "stonecutter:stonecutter/wood/poplar/poplar_wood/poplar_fence_gate",
+      "stonecutter:stonecutter/wood/poplar/poplar_wood/poplar_fence",
+      "stonecutter:stonecutter/wood/poplar/poplar_wood/poplar_planks",
+      "stonecutter:stonecutter/wood/poplar/poplar_wood/poplar_pressure_plate",
+      "stonecutter:stonecutter/wood/poplar/poplar_wood/poplar_sign",
+      "stonecutter:stonecutter/wood/poplar/poplar_wood/poplar_slab",
+      "stonecutter:stonecutter/wood/poplar/poplar_wood/poplar_stairs",
+      "stonecutter:stonecutter/wood/poplar/poplar_wood/poplar_trapdoor",
+      "stonecutter:stonecutter/wood/poplar/poplar_wood/crafting_table",
+      "stonecutter:stonecutter/wood/poplar/poplar_wood/stick"
+    ]
+  }
+}

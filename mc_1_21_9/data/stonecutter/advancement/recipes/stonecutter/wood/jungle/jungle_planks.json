@@ -1,0 +1,23 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "bamboo": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:jungle_planks"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "stonecutter:stonecutter/wood/jungle/jungle_planks/jungle_button",
+      "stonecutter:stonecutter/wood/jungle/jungle_planks/jungle_slab",
+      "stonecutter:stonecutter/wood/jungle/jungle_planks/jungle_stairs",
+      "stonecutter:stonecutter/wood/jungle/jungle_planks/stick"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "bamboo": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:acacia_planks"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "stonecutter:stonecutter/wood/acacia/acacia_planks/acacia_button",
+      "stonecutter:stonecutter/wood/acacia/acacia_planks/acacia_slab",
+      "stonecutter:stonecutter/wood/acacia/acacia_planks/acacia_stairs",
+      "stonecutter:stonecutter/wood/acacia/acacia_planks/stick"
+    ]
+  }
+}

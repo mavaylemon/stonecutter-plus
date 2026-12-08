@@ -1,0 +1,23 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "bamboo": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:mangrove_planks"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "stonecutter:stonecutter/wood/mangrove/mangrove_planks/mangrove_button",
+      "stonecutter:stonecutter/wood/mangrove/mangrove_planks/mangrove_slab",
+      "stonecutter:stonecutter/wood/mangrove/mangrove_planks/mangrove_stairs",
+      "stonecutter:stonecutter/wood/mangrove/mangrove_planks/stick"
+    ]
+  }
+}

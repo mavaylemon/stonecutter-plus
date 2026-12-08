@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "bamboo": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:jungle_log"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "stonecutter:stonecutter/wood/jungle/jungle_log/jungle_button",
+      "stonecutter:stonecutter/wood/jungle/jungle_log/jungle_door",
+      "stonecutter:stonecutter/wood/jungle/jungle_log/jungle_fence_gate",
+      "stonecutter:stonecutter/wood/jungle/jungle_log/jungle_fence",
+      "stonecutter:stonecutter/wood/jungle/jungle_log/jungle_planks",
+      "stonecutter:stonecutter/wood/jungle/jungle_log/jungle_pressure_plate",
+      "stonecutter:stonecutter/wood/jungle/jungle_log/jungle_sign",
+      "stonecutter:stonecutter/wood/jungle/jungle_log/jungle_slab",
+      "stonecutter:stonecutter/wood/jungle/jungle_log/jungle_stairs",
+      "stonecutter:stonecutter/wood/jungle/jungle_log/jungle_trapdoor",
+      "stonecutter:stonecutter/wood/jungle/jungle_log/crafting_table",
+      "stonecutter:stonecutter/wood/jungle/jungle_log/stick"
+    ]
+  }
+}

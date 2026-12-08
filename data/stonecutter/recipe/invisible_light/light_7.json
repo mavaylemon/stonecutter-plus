@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "invisible_light",
+  "ingredients": [
+    {
+      "tag": "stonecutter:invisible_light"
+    },
+    {
+      "item": "minecraft:tinted_glass"
+    },
+    {
+      "item": "minecraft:tinted_glass"
+    },
+    {
+      "item": "minecraft:glass"
+    }
+  ],
+  "result": {
+    "id": "minecraft:light",
+    "components": {
+      "block_state": {
+        "level": "7"
+      }
+    },
+    "count": 4
+  }
+}

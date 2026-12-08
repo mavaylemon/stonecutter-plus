@@ -1,0 +1,23 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "light": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#stonecutter:invisible_light"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "stonecutter:invisible_light/light_15",
+      "stonecutter:invisible_light/light_11",
+      "stonecutter:invisible_light/light_7",
+      "stonecutter:invisible_light/light_3"
+    ]
+  }
+}

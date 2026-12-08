@@ -1,0 +1,36 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_copper": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:copper_ingot"
+          }
+        ]
+      }
+    },
+    "has_copper_nautilus_armor": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:copper_nautilus_armor"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_copper",
+      "has_copper_nautilus_armor"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "stonecutter:nautilus_armor/copper_nautilus_armor"
+    ]
+  }
+}

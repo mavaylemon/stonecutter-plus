@@ -1,0 +1,36 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_golden": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:gold_ingot"
+          }
+        ]
+      }
+    },
+    "has_golden_nautilus_armor": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:golden_nautilus_armor"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_golden",
+      "has_golden_nautilus_armor"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "stonecutter:nautilus_armor/golden_nautilus_armor"
+    ]
+  }
+}

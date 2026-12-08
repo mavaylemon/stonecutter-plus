@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "bamboo": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:stripped_oak_wood"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "stonecutter:stonecutter/wood/oak/stripped_oak_wood/oak_button",
+      "stonecutter:stonecutter/wood/oak/stripped_oak_wood/oak_door",
+      "stonecutter:stonecutter/wood/oak/stripped_oak_wood/oak_fence_gate",
+      "stonecutter:stonecutter/wood/oak/stripped_oak_wood/oak_fence",
+      "stonecutter:stonecutter/wood/oak/stripped_oak_wood/oak_planks",
+      "stonecutter:stonecutter/wood/oak/stripped_oak_wood/oak_pressure_plate",
+      "stonecutter:stonecutter/wood/oak/stripped_oak_wood/oak_sign",
+      "stonecutter:stonecutter/wood/oak/stripped_oak_wood/oak_slab",
+      "stonecutter:stonecutter/wood/oak/stripped_oak_wood/oak_stairs",
+      "stonecutter:stonecutter/wood/oak/stripped_oak_wood/oak_trapdoor",
+      "stonecutter:stonecutter/wood/oak/stripped_oak_wood/crafting_table",
+      "stonecutter:stonecutter/wood/oak/stripped_oak_wood/stick"
+    ]
+  }
+}

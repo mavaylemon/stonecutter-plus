@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "bamboo": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:bamboo_planks"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "stonecutter:stonecutter/bamboo/bamboo_planks/bamboo_button",
+      "stonecutter:stonecutter/bamboo/bamboo_planks/bamboo_mosaic_slab",
+      "stonecutter:stonecutter/bamboo/bamboo_planks/bamboo_mosaic_stairs",
+      "stonecutter:stonecutter/bamboo/bamboo_planks/bamboo_mosaic",
+      "stonecutter:stonecutter/bamboo/bamboo_planks/bamboo_slab",
+      "stonecutter:stonecutter/bamboo/bamboo_planks/bamboo_stairs",
+      "stonecutter:stonecutter/bamboo/bamboo_planks/stick"
+    ]
+  }
+}

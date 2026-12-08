@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "bamboo": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:stripped_crimson_stem"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "stonecutter:stonecutter/wood/crimson/stripped_crimson_stem/crimson_button",
+      "stonecutter:stonecutter/wood/crimson/stripped_crimson_stem/crimson_door",
+      "stonecutter:stonecutter/wood/crimson/stripped_crimson_stem/crimson_fence_gate",
+      "stonecutter:stonecutter/wood/crimson/stripped_crimson_stem/crimson_fence",
+      "stonecutter:stonecutter/wood/crimson/stripped_crimson_stem/crimson_planks",
+      "stonecutter:stonecutter/wood/crimson/stripped_crimson_stem/crimson_pressure_plate",
+      "stonecutter:stonecutter/wood/crimson/stripped_crimson_stem/crimson_sign",
+      "stonecutter:stonecutter/wood/crimson/stripped_crimson_stem/crimson_slab",
+      "stonecutter:stonecutter/wood/crimson/stripped_crimson_stem/crimson_stairs",
+      "stonecutter:stonecutter/wood/crimson/stripped_crimson_stem/crimson_trapdoor",
+      "stonecutter:stonecutter/wood/crimson/stripped_crimson_stem/crafting_table",
+      "stonecutter:stonecutter/wood/crimson/stripped_crimson_stem/stick",
+      "stonecutter:stonecutter/wood/crimson/stripped_crimson_stem/crimson_shelf"
+    ]
+  }
+}

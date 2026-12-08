@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "bamboo": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:stripped_spruce_log"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "stonecutter:stonecutter/wood/spruce/stripped_spruce_log/spruce_button",
+      "stonecutter:stonecutter/wood/spruce/stripped_spruce_log/spruce_door",
+      "stonecutter:stonecutter/wood/spruce/stripped_spruce_log/spruce_fence_gate",
+      "stonecutter:stonecutter/wood/spruce/stripped_spruce_log/spruce_fence",
+      "stonecutter:stonecutter/wood/spruce/stripped_spruce_log/spruce_planks",
+      "stonecutter:stonecutter/wood/spruce/stripped_spruce_log/spruce_pressure_plate",
+      "stonecutter:stonecutter/wood/spruce/stripped_spruce_log/spruce_sign",
+      "stonecutter:stonecutter/wood/spruce/stripped_spruce_log/spruce_slab",
+      "stonecutter:stonecutter/wood/spruce/stripped_spruce_log/spruce_stairs",
+      "stonecutter:stonecutter/wood/spruce/stripped_spruce_log/spruce_trapdoor",
+      "stonecutter:stonecutter/wood/spruce/stripped_spruce_log/crafting_table",
+      "stonecutter:stonecutter/wood/spruce/stripped_spruce_log/stick",
+      "stonecutter:stonecutter/wood/spruce/stripped_spruce_log/spruce_shelf"
+    ]
+  }
+}

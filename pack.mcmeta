@@ -1,0 +1,89 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "supported_formats": {
+      "min_inclusive": 48,
+      "max_inclusive": 129
+    },
+    "min_format": 48,
+    "max_format": 129,
+    "description": [
+      {
+        "text": "New crafts on stonecutter",
+        "color": "#2da2fc"
+      },
+      "\n",
+      {
+        "text": "v.1.4",
+        "color": "#808080"
+      }
+    ]
+  },
+  "overlays": {
+    "entries": [
+      {
+        "directory": "mc_1_21_2",
+        "min_format": 57,
+        "max_format": 100000,
+        "formats": {
+          "min_inclusive": 57,
+          "max_inclusive": 100000
+        }
+      },
+      {
+        "directory": "mc_1_21_4",
+        "min_format": 61,
+        "max_format": 100000,
+        "formats": {
+          "min_inclusive": 61,
+          "max_inclusive": 100000
+        }
+      },
+      {
+        "directory": "mc_1_21_5",
+        "min_format": 71,
+        "max_format": 100000,
+        "formats": {
+          "min_inclusive": 71,
+          "max_inclusive": 100000
+        }
+      },
+      {
+        "directory": "mc_1_21_9",
+        "min_format": 88,
+        "max_format": 100000,
+        "formats": {
+          "min_inclusive": 88,
+          "max_inclusive": 100000
+        }
+      },
+      {
+        "directory": "mc_1_21_11",
+        "min_format": 94,
+        "max_format": 100000,
+        "formats": {
+          "min_inclusive": 94,
+          "max_inclusive": 100000
+        }
+      },
+      {
+        "directory": "mc_26_3",
+        "min_format": 121,
+        "max_format": 100000,
+        "formats": {
+          "min_inclusive": 121,
+          "max_inclusive": 100000
+        }
+      },
+      {
+        "directory": "mc_26_4",
+        "min_format": 129,
+        "max_format": 100000,
+        "formats": {
+          "min_inclusive": 129,
+          "max_inclusive": 100000
+        }
+      }
+    ]
+  }
+}

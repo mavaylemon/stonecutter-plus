@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "stonecutter-plus",
+  "version": "1.4",
+  "name": "Stonecutter Plus",
+  "description": "New crafts on stonecutter and more!",
+  "contact": {
+    "homepage": "https://modrinth.com/datapack/stonecutter_plus",
+    "sources": "https://github.com/mavaylemon/stonecutter-plus",
+    "issues": "https://github.com/mavaylemon/stonecutter-plus/issues"
+  },
+  "authors": [
+    "mavaylemon"
+  ],
+  "license": "MIT",
+  "icon": "pack.png",
+  "depends": {
+    "minecraft": [
+      "~26.4",
+      "<=26.3 >=1.21"
+    ],
+    "fabric-api": "*"
+  }
+}
